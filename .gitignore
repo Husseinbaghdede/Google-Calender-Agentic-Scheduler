@@ -1,0 +1,7 @@
+myvenv/
+*.pyc
+__pycache__
+.idea/
+app\jarvis\.env
+.env
+credentials.json
